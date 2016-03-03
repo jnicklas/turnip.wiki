@@ -1,4 +1,4 @@
-If you want to use fixtures on turnip features, add this code to `spec_helper.rb`:
+If you want to use fixtures on turnip features, add this code to `spec_helper.rb` or `turnip_helper.rb`:
 
 ``` ruby
 RSpec.configure do |config|
